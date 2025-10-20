@@ -1,0 +1,13 @@
+appId: com.makly.app
+onFlowStart:
+  - clearState
+name: Onboarding and open list
+steps:
+  - launchApp:
+      clearState: true
+  - assertVisible:
+      text: "List"
+  - tapOn:
+      text: "List"
+
+

@@ -1,0 +1,10 @@
+# TODO (Maestro): launch app, wait for log '[analytics] app_tti', assert duration < 2500ms
+appId: com.makly.app
+onFlowStart:
+  - clearState
+flows:
+  - run:
+      script: |
+        // placeholder: implement once analytics wired to logcat/console capture
+
+

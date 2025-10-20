@@ -1,0 +1,13 @@
+#!/bin/sh
+. "$(dirname "$0")/_/husky.sh"
+
+echo "Running ESLint..."
+npx eslint --max-warnings=0 .
+
+echo "Running Jest changed tests..."
+npx jest -o
+
+echo "Running lint-staged..."
+npx lint-staged
+
+
