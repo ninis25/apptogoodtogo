@@ -5,6 +5,9 @@ export default defineConfig({
     environment: 'node',
     globals: true,
     setupFiles: [],
+    // bcrypt is a native module and all tests share one SQLite file
+    pool: 'forks',
+    fileParallelism: false,
   },
 });
 

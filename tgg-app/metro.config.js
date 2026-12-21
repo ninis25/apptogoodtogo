@@ -16,7 +16,6 @@ config.watcher = {
 
 // Réduire la portée des fichiers surveillés
 config.resolver.blockList = [
-  /node_modules\/.*\/node_modules\/.*/,
   /.*\/\.git\/.*/,
   /.*\/\.expo\/.*/,
   /.*\/android\/.*/,

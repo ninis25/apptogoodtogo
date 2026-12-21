@@ -1,0 +1,15 @@
+# Dépendances
+node_modules/
+
+# Variables d'environnement (voir les fichiers .env.example)
+.env
+.env.*
+!.env.example
+
+# Base SQLite locale (recréée par les migrations Prisma)
+*.db
+*.db-journal
+
+# Logs et système
+*.log
+.DS_Store

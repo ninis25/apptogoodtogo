@@ -68,7 +68,7 @@ export default function App() {
           <Text style={styles.sectionTitle}>Paniers disponibles</Text>
           {demoBaskets.map((basket) => (
             <TouchableOpacity key={basket.id} style={styles.basketCard}>
-              <View style={styles.basketInfo}>
+              <View>
                 <Text style={styles.basketTitle}>{basket.title}</Text>
                 <Text style={styles.basketMerchant}>{basket.merchant}</Text>
                 <Text style={styles.basketTime}>🕒 {basket.pickupTime}</Text>
