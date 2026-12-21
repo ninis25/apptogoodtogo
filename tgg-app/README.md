@@ -3,6 +3,7 @@
 ## Démarrer en local
 
 1. Backend (dans `tgg-backend/`):
+   - Copier `.env.example` vers `.env`
    - `pnpm i` (ou `npm i`)
    - `pnpm prisma:generate` (ou `npx prisma generate`)
    - `pnpm prisma:migrate` (ou `npx prisma migrate dev --name init`)
@@ -10,7 +11,7 @@
    - `pnpm dev` (ou `npm run dev`) → écoute sur `http://localhost:4000`
 
 2. Mobile (dans `tgg-app/`):
-   - Copier `setup/env.example` vers `.env` si besoin et ajuster
+   - Copier `.env.example` vers `.env` et ajuster
      - `EXPO_PUBLIC_API_BASE=http://localhost:4000`
    - `pnpm start` (ou `npm start`)
 
